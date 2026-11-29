@@ -1,0 +1,235 @@
+.container-block {
+  background-image: url(../images/download\ \(1\).jpg);
+  width: 100%;
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main-block {
+  width: 50%;
+  /* height: 700px; */
+  background-color: #1b140dad;
+  border-radius: 20px;
+  border: 1px solid #b9b8b8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.heading-block {
+  text-align: center;
+}
+.heading-block h1 {
+  color: white;
+}
+.heading-block p {
+  color: #d3c0c0;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+.form-block {
+  width: 50%;
+}
+.inputfield-block {
+  position: relative;
+  margin-bottom: 15px;
+}
+.inputfield-block label {
+  display: block;
+  color: white;
+  font-size: 20px;
+  margin-bottom: 3px;
+}
+.inputfield-block input {
+  width: 100%;
+  height: 55px;
+  border: 1px solid #a3b18a;
+  outline: none;
+  background: none;
+  padding: 7px 0px 7px 50px;
+  font-size: 21px;
+  border-radius: 7px;
+  color: white;
+}
+.inputfield-block input::placeholder {
+  color: #d3d3d3;
+}
+.inputfield-block .ri-user-line {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  top: 45px;
+  left: 14px;
+}
+.inputfield-block .ri-mail-line {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  top: 45px;
+  left: 14px;
+}
+.inputfield-block .ri-lock-2-line {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  top: 45px;
+  left: 14px;
+}
+.inputfield-block .ri-eye-line,
+.inputfield-block .ri-eye-off-line {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  right: 15px;
+  top: 68%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+.form {
+  display: flex;
+  margin-bottom: 15px;
+}
+.inputfield input {
+  width: 50%;
+  height: 50px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  padding: 22px;
+}
+#msg {
+  color: red;
+}
+.block {
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+.checkbox-block {
+  color: white;
+}
+.forgot-block a {
+  text-decoration: none;
+  color: #93c5fd;
+}
+
+.button-block {
+  width: 50%;
+  text-align: center;
+}
+.button-block button {
+  width: 100%;
+  border: none;
+  border-radius: 4px;
+  padding: 10px;
+  font-size: 19px;
+  background: #c99700;
+  color: white;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+.button-block button:hover {
+  background: #b8860b;
+  transition: 0.3s;
+}
+.or-block {
+  color: white;
+  margin-bottom: 15px;
+}
+.google-block {
+  width: 50%;
+}
+.google-block p {
+  width: 100%;
+  border: 1px solid #a3b18a;
+  padding: 10px;
+  border-radius: 7px;
+  text-align: center;
+  font-size: 20px;
+  color: white;
+  margin-bottom: 15px;
+}
+.sign-block {
+  font-size: 20px;
+  color: white;
+  margin-bottom: 15px;
+}
+.sign-block a {
+  text-decoration: none;
+  color: #93c5fd;
+}
+.error-message {
+  width: 50%;
+  padding: 12px 15px;
+  margin-top: 15px;
+  background: #ffe5e5;
+  color: #d90429;
+  border-left: 4px solid #d90429;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (max-width: 1024px) {
+  .main-block {
+    width: 80%;
+  }
+  .form-block {
+    width: 80%;
+  }
+  .block {
+    width: 80%;
+  }
+  .button-block {
+    width: 80%;
+  }
+  .google-block {
+    width: 80%;
+  }
+}
+@media (max-width: 425px) {
+  .inputfield-block {
+    margin-bottom: 8px;
+  }
+  .inputfield-block input {
+    font-size: 18px;
+    padding: 4px 0px 4px 38px;
+  }
+  .block {
+    font-size: 18px;
+    flex-direction: column;
+    margin-bottom: 8px;
+  }
+  .button-block {
+    margin-bottom: 8px;
+  }
+  .button-block button {
+    padding: 8px;
+    margin-bottom: 0px;
+  }
+  .google-block p {
+    padding: 8px;
+    margin-bottom: 8px;
+  }
+  .sign-block {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+}
