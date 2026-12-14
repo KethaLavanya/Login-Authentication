@@ -1,21 +1,55 @@
-<<<<<<< HEAD
-# React + Vite
+Login Authentication System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+About the Project
 
-Currently, two official plugins are available:
+This project is a Login Authentication System developed to provide a simple and user-friendly login and registration experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Features
 
-## React Compiler
+- User Registration
+- User Login
+- Form Validation
+- User-Friendly Interface
+- Authentication
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Technologies Used
 
-## Expanding the ESLint configuration
+- Frontend: React.js,HTML,CSS,JavaScript
+- Backend: Node.js,Express.js
+- Database: MongoDB
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# Login-Authentication
-A web-based user login and registration authentication project
->>>>>>> 61bfd9c75d5f43cb08b5d3cd3cd0d538f294c3a1
+Project Structure
+
+Login-Authentication/
+├── public/
+├── src/
+├── package.json
+└── README.md
+
+Installation
+
+1. Clone the repository:
+
+git clone https://github.com/KethaLavanya/Login-Authentication.git
+
+2. Open the project folder:
+
+cd Login-Authentication
+
+3. Install dependencies:
+
+npm install
+
+4. Run the project:
+
+npm run dev
+
+Project Purpose
+
+The main purpose of this project is to understand user authentication and full-stack web development concepts.
+
+Author
+
+Ketha Lavanya
+
+GitHub: https://github.com/KethaLavanya
